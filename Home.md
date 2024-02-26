@@ -1,5 +1,6 @@
 # Description
-## A.1) Currently, all parts of my program are working, but list() does not display the contents of AddressBook alphabetically by last name.
+## A.1) 
+Currently, all parts of my program are working, but list() does not display the contents of AddressBook alphabetically by last name.
 
 ##A.2) - Classes
 - AddressBookApplication: Contains main, from which the user can access all menu options and modify the AddressBook object.
