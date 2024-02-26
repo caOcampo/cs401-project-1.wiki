@@ -2,7 +2,7 @@
 ## A.1) 
 Currently, all parts of my program are working, but list() does not display the contents of AddressBook alphabetically by last name.
 
-##A.2) - Classes
+## A.2) - Classes
 - AddressBookApplication: Contains main, from which the user can access all menu options and modify the AddressBook object.
 - Menu: Contains methods to display various prompts, including menu options and prompts for specific items in an AddressEntry.
 - AddressEntry: Contains setters, getters, and default constructor for AddressEntry objects.
