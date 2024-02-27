@@ -31,7 +31,9 @@ D4
 
 
 ## E - Commit History
-![image](https://github.com/caOcampo/cs401-project-1/assets/93887942/93240b68-09ed-4a48-803a-215888e4e563)
+![commits](https://github.com/caOcampo/cs401-project-1/assets/93887942/95c9abce-93b5-477d-b66b-a08d12dd5e37)
+![tree](https://github.com/caOcampo/cs401-project-1/assets/93887942/c4e2a669-82a3-45d6-a2d9-3210f9732431)
+
 
 ## F - Demonstration
 [https://youtu.be/WkCDB74_wxg](https://youtu.be/WkCDB74_wxg)
