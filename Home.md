@@ -15,6 +15,19 @@ https://github.com/caOcampo/cs401-project-1/blob/main/AddressBookApplication/Jav
 ![AddressBookApplication](https://github.com/caOcampo/cs401-project-1/assets/93887942/5978d066-1234-4c6a-8e8b-fb8d9807071a)
 
 ## D - Screenshots
+D1
+![d1a](https://github.com/caOcampo/cs401-project-1/assets/93887942/b86e597f-3a54-4260-bbff-d1f0d1d7cbbe)
+![d1b](https://github.com/caOcampo/cs401-project-1/assets/93887942/1b786eb1-1159-47e8-a166-2c4e7e2acd54)
+
+D2
+![d2a](https://github.com/caOcampo/cs401-project-1/assets/93887942/33565ae2-2374-488c-ae82-4d7b26219901)
+![d2b](https://github.com/caOcampo/cs401-project-1/assets/93887942/7a92496e-ffd5-44be-9c19-e7fb41e99f84)
+
+D3
+![d3a](https://github.com/caOcampo/cs401-project-1/assets/93887942/d814e57a-7c80-4f85-b739-152b510d431c)
+
+D4
+![d4](https://github.com/caOcampo/cs401-project-1/assets/93887942/6cc5086f-fd3a-4fe3-9d34-e59601ad0cec)
 
 
 ## E - Commit History
