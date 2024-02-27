@@ -19,3 +19,6 @@ https://github.com/caOcampo/cs401-project-1/blob/main/AddressBookApplication/Jav
 
 ## E - Commit History
 ![image](https://github.com/caOcampo/cs401-project-1/assets/93887942/93240b68-09ed-4a48-803a-215888e4e563)
+
+## F - Demonstration
+[https://youtu.be/WkCDB74_wxg](https://youtu.be/WkCDB74_wxg)
